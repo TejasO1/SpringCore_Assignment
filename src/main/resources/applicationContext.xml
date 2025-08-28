@@ -5,6 +5,7 @@
         http://www.springframework.org/schema/beans
         http://www.springframework.org/schema/beans/spring-beans.xsd">
 
+
     <!-- Book beans using constructor injection -->
     <bean id="book1" class="com.example.library.Book">
         <constructor-arg value="101"/>
